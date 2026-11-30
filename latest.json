@@ -1,6 +1,6 @@
 {
-  "version": "1.18.1",
-  "notes": "New: before you remove an app, one line says when Time Machine's last completed backup is 3 or more days old, or when there isn't one, so you can back up first. It never stops the removal. Full Disk Access help is clearer when another copy of the app is the one switched on. The Pangalin name is easier to read in Dark Mode.",
+  "version": "1.18.2",
+  "notes": "Security fix: the background helper now works only for administrator accounts, and turning a system startup item on or off, or removing it, asks for your approval first. Before, another account on the same Mac could switch off system startup items once an administrator had added the helper. If you use a standard account, system items now need an administrator account.",
   "notes_url": "https://www.pangalin.com/pangalin-uninstaller/",
   "download_url": "https://www.pangalin.com/download/pangalin-uninstaller/"
 }
