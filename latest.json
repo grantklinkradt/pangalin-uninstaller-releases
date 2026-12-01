@@ -1,6 +1,6 @@
 {
-  "version": "1.18.2",
-  "notes": "Security fix: the background helper now works only for administrator accounts, and turning a system startup item on or off, or removing it, asks for your approval first. Before, another account on the same Mac could switch off system startup items once an administrator had added the helper. If you use a standard account, system items now need an administrator account.",
+  "version": "1.19.0",
+  "notes": "New: Leftovers lists the privacy permissions still held by apps you've removed, with a link to each list in Privacy & Security. The uninstall review says plainly which permissions it resets, and no longer freezes with thousands of leftover files.",
   "notes_url": "https://www.pangalin.com/pangalin-uninstaller/",
   "download_url": "https://www.pangalin.com/download/pangalin-uninstaller/"
 }
