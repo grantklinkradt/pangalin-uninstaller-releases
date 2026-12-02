@@ -1,6 +1,6 @@
 {
-  "version": "1.19.0",
-  "notes": "New: Leftovers lists the privacy permissions still held by apps you've removed, with a link to each list in Privacy & Security. The uninstall review says plainly which permissions it resets, and no longer freezes with thousands of leftover files.",
+  "version": "1.20.0",
+  "notes": "New: Leftovers can reset the privacy permissions that apps you've removed left behind, after asking first. Removed apps show their real names, each row says what to do when Reset isn't offered, and the section folds to one line. A one-time bar asks whether to tell you about new versions.",
   "notes_url": "https://www.pangalin.com/pangalin-uninstaller/",
   "download_url": "https://www.pangalin.com/download/pangalin-uninstaller/"
 }
